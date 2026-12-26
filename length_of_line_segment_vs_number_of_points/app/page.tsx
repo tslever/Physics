@@ -150,7 +150,7 @@ export default function Home() {
         fontFamily: "Arial, sans-serif",
       }}
     >
-      <h1>Normally Distributed Points</h1>
+      <h1>Measurements of (0, 0) with Random Errors in x and y Coordinates</h1>
 
       <form
         onSubmit={graphPoints}
